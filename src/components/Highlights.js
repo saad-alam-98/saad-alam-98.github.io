@@ -1,5 +1,6 @@
 import React from "react";
 import { FiArrowUpRight } from "react-icons/fi";
+import AchievementCounter from "./AchievementCounter";
 
 const highlights = [
   {
@@ -52,7 +53,7 @@ export default function Highlights() {
         {highlights.map((item) => (
           <article key={item.figure}>
             <div className="editorial-ledger-figure">
-              <strong>{item.figure}</strong>
+              <strong>{item.figure === "1M+" ? <AchievementCounter value={1000000} label="1 million or more downloads" /> : item.figure}</strong>
               <span>{item.label}</span>
             </div>
             <div className="editorial-ledger-entry">
