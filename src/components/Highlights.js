@@ -6,24 +6,24 @@ const highlights = [
   {
     figure: "1M+",
     label: "Downloads · El Patrón",
-    title: "Shipped gameplay for a million-download game",
-    description: "El Patrón: Idle Cartel reached 1M+ downloads on Google Play. As a senior developer, I implemented its main gameplay loop, daily rewards, boosts, and remotely configured events.",
+    title: "Built core progression for El Patrón",
+    description: "Implemented the main gameplay loop, daily rewards, boosts, and remotely configured events for El Patrón: Idle Cartel.",
     href: "#project-3",
     link: "See El Patrón",
   },
   {
     figure: "Development lead",
     label: "Narcos: Idle Empire of Crime",
-    title: "Led a live game's development and team delivery",
-    description: "I led development, managed developers, and reviewed and merged pull requests. I also built Battle Mode, puzzles, and the weekly event system, with remotely pushed schedules, milestones, and leaderboard rewards that needed no new client build.",
+    title: "Led development of Narcos: Idle Empire of Crime",
+    description: "Managed developer delivery and PR reviews while building Battle Mode, puzzle minigames, and weekly events with remotely updated schedules, milestones, and leaderboard rewards.",
     href: "#project-4",
     link: "See Narcos",
   },
   {
     figure: "Full combat loop",
     label: "Tollan Survivors",
-    title: "Built combat from player attacks to boss fights",
-    description: "I implemented character skins and abilities, player attacks, enemy spawning, distinct enemy and boss AI, and the Boss Mode flow from hordes and mini-bosses to the boss arena. I also worked on memory optimization and Unity server integrations.",
+    title: "Built combat from player abilities through the boss arena",
+    description: "Implemented character skins and abilities, player attacks, enemy spawning, and distinct enemy and boss AI. Boss Mode moves players from hordes and mini-bosses into an arena encounter.",
     href: "#project-21",
     link: "See Tollan Survivors",
   },
@@ -34,6 +34,12 @@ const highlights = [
     description: "I implemented and shipped socket multiplayer integration to players, including synchronized moves, reconnects, and match recovery in the Flutter/Flame client.",
     href: "#project-1",
     link: "See Spades",
+  },
+  {
+    figure: "Photon",
+    label: "Private client · Pool game",
+    title: "Implemented multiplayer features",
+    description: "Used Photon to add multiplayer features to a pool game.",
   },
   {
     figure: "Android + iOS",
@@ -59,7 +65,7 @@ export default function Highlights() {
             <div className="editorial-ledger-entry">
               <h3>{item.title}</h3>
               <p>{item.description}</p>
-              <a href={item.href}>{item.link} <FiArrowUpRight aria-hidden="true" /></a>
+              {item.href && <a href={item.href}>{item.link} <FiArrowUpRight aria-hidden="true" /></a>}
             </div>
           </article>
         ))}

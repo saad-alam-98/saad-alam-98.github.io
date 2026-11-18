@@ -8,6 +8,8 @@ const groups = [
     skills: [
       "Unity 6 / 2022",
       "C#",
+      "Photon Multiplayer",
+      "AR/VR (ARKit, ARCore, Vuforia)",
       "ScriptableObjects",
       "TextMeshPro",
       "Editor scripting",
@@ -47,6 +49,7 @@ const groups = [
       "Docker",
       "Firebase",
       "PlayFab",
+      "ElevenLabs API (AI-generated voice)",
     ],
   },
   {

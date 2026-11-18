@@ -4,7 +4,7 @@ export const profile = {
   location: "Karachi, Pakistan",
   email: "saadalam1192@gmail.com",
   phone: "+92 332 2180984",
-  cv: "https://drive.google.com/file/d/1drzGSnORUoC0xrta7UFUofPoaUq9_ppd/view?usp=sharing",
+  cv: "https://drive.google.com/file/d/1haTZvaoqMWg_QTpKAW2mvVnyERZ5fhKS/view?usp=sharing",
   linkedin: "https://www.linkedin.com/in/saad-alam-sa/",
   github: "https://github.com/saad-alam-98",
   caseStudy: "https://github.com/saad-alam-98/dotnet-backend-case-study",
@@ -19,7 +19,7 @@ export const experience = [
     role: "Senior Software Engineer",
     dates: "Jan 2025 — Present",
     detail:
-      "Implement features across the Unity client and server for Tollan Survivors. Build reusable combat and progression systems, debug gameplay and UI, and contribute to Next.js applications, API routes, build workflows, and performance improvements.",
+      "Build and maintain gameplay, combat, progression, and UI systems across Tollan Survivors’ Unity client and server. Improved build workflows and reduced build size by 20%.",
   },
   {
     company: "Big Wolf Games",
@@ -28,7 +28,7 @@ export const experience = [
     role: "Senior Software Developer",
     dates: "Mar 2019 — Sep 2024",
     detail:
-      "Developed commercial Unity titles including El Patrón: Idle Cartel and Narcos: Idle Empire of Crime. Delivered gameplay, UI, progression, and live events; profiled CPU and memory; integrated Firebase, PlayFab, and advertising APIs. Reviewed code, mentored developers, and led Flutter/Flame work.",
+      "Led development of Narcos: Idle Empire of Crime, managing developer delivery and reviews; built Battle Mode, puzzle minigames, and a remotely configured weekly event system. Delivered gameplay, UI, progression, and live events for El Patrón and Narcos. Integrated ElevenLabs AI voice, created an underwater VR experience, and resolved duplicate assets across bundles, reducing memory use by 50%.",
   },
   {
     company: "Dreamnode Studios",
@@ -37,7 +37,7 @@ export const experience = [
     role: "Software Engineer",
     dates: "Jul 2018 — Mar 2019",
     detail:
-      "Managed delivery from design and development through testing, deployment, and support. Developed Unity AR/VR experiences with ARKit, ARCore, and Vuforia, alongside 2D gameplay features.",
+      "Developed Unity AR/VR experiences with ARKit, ARCore, and Vuforia, alongside 2D gameplay features. Managed delivery through testing, deployment, and support.",
   },
   {
     company: "The Game Storm Studios",

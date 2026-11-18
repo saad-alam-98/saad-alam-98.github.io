@@ -9,10 +9,10 @@ export default function Hero() {
     <section id="home" className="editorial-home shell">
       <div className="editorial-intro">
         <div className="editorial-lead">
-          <p className="editorial-role">Senior Gameplay Engineer · Unity / C#</p>
+          <p className="editorial-role">Senior Gameplay &amp; Software Engineer · Unity / C#</p>
           <h1>Muhammad<br />Saad Alam</h1>
           <p className="editorial-statement">I build the systems behind play.</p>
-          <p className="editorial-deck">I build gameplay systems, combat mechanics, boss encounters, and live features for shipped games. I also work on backend integrations, performance optimization, and development tools, with a focus on making systems reliable and easier to maintain.</p>
+          <p className="editorial-deck">Senior gameplay and software engineer with 8+ years building commercial Unity games. I led development of Narcos: Idle Empire of Crime, built Tollan Survivors’ combat and boss systems, and shipped socket multiplayer for Spades.</p>
           <div className="editorial-lead-actions">
             <a href="#featured">See gameplay <FiArrowDown aria-hidden="true" /></a>
             <a href={profile.cv} target="_blank" rel="noreferrer">View résumé <FiArrowUpRight aria-hidden="true" /></a>
@@ -31,16 +31,14 @@ export default function Hero() {
         <aside className="editorial-id" aria-label="Profile and contact details">
           <div className="editorial-id-top">
             <div className="editorial-id-photo"><img src={asset("/saad-alam.webp")} alt="Portrait of Muhammad Saad Alam" width="900" height="900" fetchpriority="high" /></div>
-            <div className="editorial-id-copy"><strong>Muhammad Saad Alam</strong><span className="editorial-id-role">Senior Gameplay Engineer</span><span>Gameplay Systems · Backend Engineering · Live Operations</span></div>
+            <div className="editorial-id-copy"><strong>Muhammad Saad Alam</strong><span className="editorial-id-role">Senior Gameplay Engineer</span><span>Gameplay · Multiplayer · Backend Systems</span></div>
           </div>
           <dl>
             <div><dt>Shipped games</dt><dd><AchievementCounter value={5} label="5 or more shipped games" /> across mobile and browser</dd></div>
             <div><dt>Game reach</dt><dd><AchievementCounter value={1000000} label="1 million or more downloads" /> downloads · El Patrón</dd></div>
-            <div><dt>Engineering</dt><dd>Designed and built gameplay and backend systems</dd></div>
-            <div><dt>Live operations</dt><dd>Shipped live features without client updates</dd></div>
+            <div><dt>Live operations</dt><dd>Weekly events and rewards updated remotely</dd></div>
             <div><dt>Experience</dt><dd>Building games since <b>2017</b></dd></div>
-            <div><dt>Work</dt><dd>Remote from Pakistan · US/EU hours</dd></div>
-            <div><dt>Looking for</dt><dd>Senior / Lead Engineer · Gameplay &amp; Backend</dd></div>
+            <div><dt>Work</dt><dd>Remote · US/EU hours</dd></div>
           </dl>
           <div className="editorial-id-actions">
             <a href={`mailto:${profile.email}`}>Email me</a>

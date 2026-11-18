@@ -2,7 +2,7 @@
   {
     "id": 21,
     "title": "Tollan Survivors",
-    "description": "An action roguelite with survival combat, character progression, enemy hordes, and boss battles. I built enemy spawning, combat, boss encounters, and the full Boss Mode arena flow.",
+    "description": "An action roguelite with survival combat, character progression, enemy hordes, and boss battles. I implemented enemy spawning, combat, and the full Boss Mode flow from hordes to the arena.",
     "technologies": ["Unity", "C#", "Addressables"],
     "videoLink": "/tollan-gameplay.mp4",
     "category": "gameplay",
@@ -27,7 +27,7 @@
   {
     "id": 3,
     "title": "El Patrón: Idle Cartel",
-    "description": "A story-driven idle tycoon and factory management game with automated production, character collection and upgrades, narrative episodes, and competitive limited-time events. 1M+ downloads.",
+    "description": "Implemented the main gameplay loop, daily rewards, boosts, and remotely configured events for El Patrón: Idle Cartel, a story-driven idle tycoon.",
     "technologies": [
       "Unity",
       "C#"
@@ -40,7 +40,7 @@
   {
     "id": 4,
     "title": "Narcos: Idle Empire of Crime",
-    "description": "A story-driven idle tycoon and business management sim with shooting, driving, battles, Save the Hippo, puzzles, time-limited events, social features, in-app purchases, ads, and VIP subscriptions.",
+    "description": "Led development of this story-driven idle business sim, building Battle Mode, puzzle minigames, and weekly events with remote schedules, milestones, and leaderboard rewards.",
     "technologies": [
       "Unity",
       "C#"

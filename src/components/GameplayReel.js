@@ -41,7 +41,10 @@ export default function GameplayReel() {
   };
 
   return (
-    <figure id="featured" className="editorial-reel" aria-label="Gameplay reel from selected projects">
+    <figure id="featured" className="editorial-reel" aria-labelledby="featured-title">
+      <div className="section-heading">
+        <h2 id="featured-title">Selected gameplay</h2>
+      </div>
       <div className="editorial-reel-frame">
         <video ref={videoRef}
           poster={asset(mobile ? "/gameplay-reel-poster.jpg" : "/gameplay-reel-wide-poster.jpg")}
