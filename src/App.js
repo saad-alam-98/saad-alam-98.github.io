@@ -1,5 +1,7 @@
 import React, { useEffect } from "react";
 import { MotionConfig } from "framer-motion";
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import Highlights from "./components/Highlights";
@@ -9,38 +11,41 @@ import Projects from "./components/Projects";
 import Skills from "./components/Skills";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
-import NetworkBackground from "./components/NetworkBackground";
+
+gsap.registerPlugin(ScrollTrigger);
+
 export default function App() {
   useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) return;
-    const sections = document.querySelectorAll("#highlights, .editorial-recommendation, #projects, #experience, #skills, #contact");
-    let observer;
-    try {
-      sections.forEach((section) => section.classList.add("scroll-reveal-pending"));
-      observer = new IntersectionObserver((entries) => entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        entry.target.classList.remove("scroll-reveal-pending");
-        entry.target.classList.add("scroll-revealed");
-        observer.unobserve(entry.target);
-      }), { threshold: 0.12 });
-      sections.forEach((section) => observer.observe(section));
-    } catch {
-      sections.forEach((section) => section.classList.remove("scroll-reveal-pending"));
-    }
-    return () => observer?.disconnect();
+    const media = gsap.matchMedia();
+    media.add("(prefers-reduced-motion: no-preference)", (context) => {
+      ScrollTrigger.batch(".feature-copy h3, .case-intro h2, .timeline-item, .editorial-recommendation h2, #contact h2", {
+        start: "top 94%",
+        once: true,
+        onEnter: (headings) => context.add(() => {
+          if (document.hidden) return;
+          gsap.from(headings, { y: 13, opacity: 0.72, duration: 0.54, stagger: 0.065, ease: "power3.out", clearProps: "opacity,transform" });
+        }),
+      });
+    });
+    const refreshDetails = (event) => {
+      if (event.target instanceof HTMLDetailsElement) ScrollTrigger.refresh();
+    };
+    document.addEventListener("toggle", refreshDetails, true);
+    return () => {
+      document.removeEventListener("toggle", refreshDetails, true);
+      media.revert();
+    };
   }, []);
+
   return (
     <MotionConfig reducedMotion="user">
-      <a className="skip-link" href="#main">
-        Skip to content
-      </a>
-      <NetworkBackground />
+      <a className="skip-link" href="#main">Skip to content</a>
       <Navbar />
       <main id="main">
         <Hero />
+        <Projects />
         <Highlights />
         <Recommendation />
-        <Projects />
         <About />
         <Skills />
         <Contact />

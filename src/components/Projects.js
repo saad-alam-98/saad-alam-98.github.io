@@ -3,6 +3,7 @@ import { FiArrowUpRight, FiPlay, FiX } from "react-icons/fi";
 import projects from "../data/projects.json";
 import { asset } from "../data/profile";
 import FeaturedGame from "./FeaturedGame";
+import { featuredProjectIds, SelectedWork, SaudiPlus } from "./SelectedWork";
 const filters = [
   ["all", "All work"],
   ["gameplay", "Gameplay"],
@@ -10,6 +11,8 @@ const filters = [
   ["idle", "Idle games"],
   ["hypercasual", "Hyper-casual"],
 ];
+const galleryProjects = projects.filter(({ id }) => !featuredProjectIds.includes(id));
+const galleryFilters = filters.filter(([id]) => id === "all" || galleryProjects.some((project) => project.category === id));
 export default function Projects() {
   const [filter, setFilter] = useState("all");
   const [expanded, setExpanded] = useState(false);
@@ -26,8 +29,7 @@ export default function Projects() {
       document.body.style.overflow = previousOverflow;
     };
   }, [video]);
-  const ordered = projects;
-  const filtered = ordered.filter(
+  const filtered = galleryProjects.filter(
     (p) => filter === "all" || p.category === filter,
   );
   const initialCount = 6;
@@ -35,17 +37,19 @@ export default function Projects() {
   const resultCount = filtered.length;
   return (
     <section id="projects" className="section shell game-showcase" data-filter={filter}>
+      <SelectedWork watch={setVideo} />
+      <SaudiPlus />
       <div className="section-heading">
         <div>
-          <h2>Made for play.</h2>
+          <h2>Project gallery</h2>
         </div>
         <p>
-          Shipped games, multiplayer work, and smaller gameplay prototypes.
+          More games and gameplay prototypes.
         </p>
       </div>
       <div className="project-toolbar">
         <div className="filter-list" role="group" aria-label="Filter projects">
-          {filters.map(([id, label]) => (
+          {galleryFilters.map(([id, label]) => (
             <button
               key={id}
               aria-pressed={filter === id}

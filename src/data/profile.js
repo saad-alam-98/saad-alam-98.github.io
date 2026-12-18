@@ -17,9 +17,9 @@ export const experience = [
     location: "San Francisco, California, United States",
     workMode: "Remote",
     role: "Senior Software Engineer",
-    dates: "Jan 2025 — Present",
+    dates: "January 2025 — November 2026",
     detail:
-      "Build and maintain gameplay, combat, progression, and UI systems across Tollan Survivors’ Unity client and server. Improved build workflows and reduced build size by 20%.",
+      "Built combat, progression and live-event systems for Tollan Survivors. For Tollan Hub, worked with the CTO and delivered features spanning PostgreSQL, REST APIs and React.",
   },
   {
     company: "Big Wolf Games",

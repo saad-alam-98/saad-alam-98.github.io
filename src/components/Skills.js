@@ -1,98 +1,24 @@
 import React from "react";
-import { FiCode, FiCpu, FiServer, FiUsers } from "react-icons/fi";
-const groups = [
-  {
-    title: "Gameplay & tools",
-    icon: FiCode,
-    description: "Reusable systems for games that keep evolving.",
-    skills: [
-      "Unity 6 / 2022",
-      "C#",
-      "Photon Multiplayer",
-      "AR/VR (ARKit, ARCore, Vuforia)",
-      "ScriptableObjects",
-      "TextMeshPro",
-      "Editor scripting",
-      "Physics",
-      "UniTask",
-      "DOTween",
-    ],
-  },
-  {
-    title: "Performance & delivery",
-    icon: FiCpu,
-    description: "Find the bottleneck. Make the next release better.",
-    skills: [
-      "Unity Profiler",
-      "CPU & memory profiling",
-      "Addressables",
-      "Asset loading",
-      "Object pooling",
-      "Build workflows",
-      "SOLID principles",
-    ],
-  },
-  {
-    title: "Backend & web",
-    icon: FiServer,
-    description: "The services and integrations behind the experience.",
-    skills: [
-      "ASP.NET Core",
-      "EF Core",
-      "SQL Server",
-      "REST APIs",
-      "Identity / JWT",
-      "Next.js",
-      "TypeScript",
-      "Go",
-      "AWS",
-      "Docker",
-      "Firebase",
-      "PlayFab",
-      "ElevenLabs API (AI-generated voice)",
-    ],
-  },
-  {
-    title: "Team & cross-platform",
-    icon: FiUsers,
-    description: "Thoughtful implementation, review, and collaboration.",
-    skills: [
-      "Code reviews",
-      "Developer mentoring",
-      "Flutter / Flame",
-      "Git",
-      "Jira",
-      "Designer & artist collaboration",
-      "Codex",
-      "Claude Code",
-    ],
-  },
+
+const capabilities = [
+  ["Game & multiplayer development", "Gameplay systems, networked play and real-time performance.", ["Unity 6 / 2022", "C#", "Photon Multiplayer", "Flutter / Flame", "AR/VR (ARKit, ARCore, Vuforia)", "ScriptableObjects", "TextMeshPro", "Editor scripting", "Physics", "UniTask", "DOTween", "Unity Profiler", "CPU & memory profiling", "Object pooling"]],
+  ["Backend engineering", "API design, permissions and third-party integrations.", ["ASP.NET Core", "Node.js", "REST APIs", "Identity / JWT", "Go", "ElevenLabs API (AI-generated voice)"]],
+  ["Full-stack development", "Features that span application logic and the user interface.", ["Next.js", "React", "TypeScript"]],
+  ["Data & persistence", "Relational schemas, queries and application data access.", ["PostgreSQL", "SQL Server", "Prisma", "EF Core"]],
+  ["Cloud & delivery", "Builds, live content, and hosted services.", ["AWS", "Docker", "Firebase", "PlayFab", "Unity Cloud Build", "Addressables", "Asset loading", "Build workflows"]],
+  ["Engineering practices & AI-assisted development", "Reviews, testing and collaboration across disciplines.", ["Code reviews", "Playwright", "SOLID principles", "Developer mentoring", "Git", "Jira", "Designer & artist collaboration", "Codex", "Claude Code", "Unity MCP"]],
 ];
+
 export default function Skills() {
   return (
-    <section id="skills" className="section shell">
-      <div className="section-heading">
-        <div>
-          <p className="eyebrow">04 / TOOLKIT</p>
-          <h2>What I bring to the build.</h2>
-        </div>
-        <p>
-          Tools and practices used across my professional work and independent
-          projects.
-        </p>
-      </div>
-      <div className="skills-grid">
-        {groups.map((group) => (
-          <article key={group.title} className="skill-card">
-            <group.icon className="skill-icon" />
-            <h3>{group.title}</h3>
-            <p>{group.description}</p>
-            <div className="tags">
-              {group.skills.map((skill) => (
-                <span key={skill}>{skill}</span>
-              ))}
-            </div>
-          </article>
+    <section id="skills" className="section shell" aria-labelledby="skills-title">
+      <div className="section-heading"><h2 id="skills-title">Technical skills</h2></div>
+      <div className="capability-list">
+        {capabilities.map(([title, description, tools], index) => (
+          <details key={title} open={index === 0 || undefined}>
+            <summary><strong>{title}</strong><span>{description}</span></summary>
+            <ul>{tools.map((tool) => <li key={tool}>{tool}</li>)}</ul>
+          </details>
         ))}
       </div>
     </section>

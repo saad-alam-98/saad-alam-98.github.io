@@ -6,7 +6,6 @@ export default function About() {
       <div className="shell">
         <div className="about-grid">
           <div>
-            <p className="eyebrow">02 / ABOUT ME</p>
             <h2>
               An engineer who
               <br />
@@ -15,16 +14,9 @@ export default function About() {
           </div>
           <div className="about-copy">
             <p>
-              I’m a Unity and C# engineer based in Karachi. I’ve been building
+              I’m a senior software engineer based in Karachi. I’ve been building
               professionally since 2017, working on commercial games, live
-              updates, and the systems that connect clients to online services.
-            </p>
-            <p>
-              At Tollan Universe, I implement features across the Unity client,
-              server, and Next.js applications. Before that, I spent over five
-              years at Big Wolf Games working on titles including El Patrón:
-              Idle Cartel and Narcos: Idle Empire of Crime, alongside
-              cross-platform Flutter/Flame development.
+              updates, and the systems that connect clients to online services. I have worked remotely across US and EU hours.
             </p>
             <p>
               I enjoy profiling a slow frame, making a system easier to extend,
@@ -57,17 +49,16 @@ export default function About() {
         <div id="experience" className="experience">
           <div className="section-heading">
             <div>
-              <p className="eyebrow">THE JOURNEY</p>
               <h2>Experience</h2>
             </div>
           </div>
           <div className="timeline">
-            {experience.map((job, i) => (
+            {experience.map((job) => (
               <article className="timeline-item" key={job.company}>
                 <div className="timeline-date">
                   <span className="timeline-dot" />
                   {job.dates}
-                  {i === 0 && <span className="current-badge">Current</span>}
+
                 </div>
                 <div>
                   <h3>{job.company}</h3>
@@ -77,6 +68,7 @@ export default function About() {
                     <span className="work-mode">{job.workMode}</span>
                   </div>
                   <p>{job.detail}</p>
+                  {job.company === "Tollan Universe" && <a className="text-link" href="#project-21">Explore Tollan Universe contributions</a>}
                 </div>
               </article>
             ))}

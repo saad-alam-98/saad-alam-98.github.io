@@ -2,38 +2,12 @@
 
 <!-- impeccable:product-schema 1 -->
 
-## Platform
+Muhammad Saad Alam's portfolio helps recruiters, hiring managers, game studios, and software engineering teams evaluate his work and contact him. It presents over eight years of experience spanning gameplay, multiplayer, backend, full-stack delivery and technical leadership. Tollan Universe employment ended in November 2026.
 
-web
+## Capabilities and constraints
 
-## Product Purpose
-
-Muhammad Saad Alam's professional portfolio presents his existing projects, experience, skills, and contact information. It covers Unity and C# game development, live features, backend services, and web engineering.
-
-## Capabilities and Constraints
-
-- Preserve every existing text string, project, experience entry, skill, and link. Do not invent professional claims or rewrite factual content.
-- Preserve navigation anchors, project filters, expansion controls, gameplay video dialog, CV links, email copying, and external destinations.
-- Reuse React 18, Create React App, existing icons, and the current dependency set. Preserve GitHub Pages compatibility.
-- This task changes visual presentation; it does not change APIs, backend logic, routing, or deployment.
-- Maintain accessibility, metadata, responsive behavior, and performance.
-
-## Brand Commitments
-
-The user requires a dark theme. The light Engineering Edition was rejected. The user subsequently rejected the Tollan-led Project Theatre opening, saying: "I didn't like Tollan banner as the face of website, previous design of introducing myself was good". The homepage must introduce Muhammad Saad Alam with his existing portrait, professional introduction, headline, and actions. Tollan belongs in Selected Work below the introduction. Preserve all existing professional content, project artwork, links, and functionality. The earlier banner-first comp is superseded; it is no longer a fidelity target. Retain the dark palette and refined typography/navigation.
-
-## Portfolio Priority
-
-This is primarily a game-developer portfolio. After the personal introduction, display Tollan Hub and the existing games together in a responsive grid: three per row on desktop, two on tablet, one on phone. Tollan's image belongs inside its description card, without a separate large banner. Saudi Plus and the kids' game project follow the game catalogue as the last project entries. Preserve all original descriptions, projects, skills, experience, links and working controls.
-
-## Evidence on Hand
-
-- `src/data/profile.js`: professional details, experience, and external links.
-- `src/data/projects.json`: the existing 19-project catalogue.
-- `src/components/`: existing professional copy and skills.
-- `public/saad-alam.webp` and `public/Icons/`: supplied portrait and project images.
-- `New/`: existing reference documents; do not publish their private contents.
-
-## Open Decisions
-
-Primary audience priority (recruiters versus clients) has not been confirmed. No standing image-first or code-first workflow preference has been selected.
+- Introduce Saad before the work. Keep his role, experience, work, résumé and contact immediately visible. Technology names belong in project details and skills.
+- Lead the featured game work with Tollan Survivors, then show Narcos, El Patrón and Spades. Give Saudi Plus a direct link from Work and a prominent architecture walkthrough. Keep a compact gallery for other games and retain the independent project.
+- Preserve factual descriptions, achievements, the full attributed recommendation, authentic game media and external resources. Present Saudi Plus as an archived backend with a documented architecture.
+- Keep the React 18 and Create React App stack deployable to GitHub Pages. Support keyboard, touch and reduced motion. Important copy and controls remain available during motion and media playback.
+- The owner approved the dark Engineer's Workshop, a suspended brass sign with his existing portrait and approved expertise text, and amber as the primary action color. Do not deploy until the owner approves the final implementation.

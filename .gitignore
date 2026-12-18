@@ -1,6 +1,15 @@
 # Dependencies
 node_modules/
 .reference/
+/references/
+/Issues/
+/.impeccable/archive/
+/.impeccable/mocks/
+/.impeccable/review/*
+!/.impeccable/review/SCRAPBOOK-REFERENCE.md
+/.agents/
+/skills-lock.json
+/Muhammad Saad Alam - Senior Unity Developer.pdf
 output/
 .playwright-cli/
 npm-debug.log*
